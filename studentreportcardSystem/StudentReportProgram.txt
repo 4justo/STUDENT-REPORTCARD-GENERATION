@@ -1,0 +1,45 @@
+# Student Report Card Generator (Java)
+
+This Java program allows teachers or school staff to input student grades and automatically generate a formatted class report. It handles data entry for 12 students, computes subject totals, averages, overall scores, and grade rankings, and then displays the results in a structured table.
+
+## Features included in the program
+
+- Input school details such as school name, teacher name, grade level, and year.
+- Enter the name and grades for 12 students.
+- Calculates each student’s:
+  - Total score across all subjects
+  - Letter grade (A–F) based on the total
+- Computes class-wide statistics:
+  - Total score per subject
+  - Average score per subject
+  - Number of A, B, C, D, and F grades
+- Outputs a clean tabular report to the console.
+
+## Grade Ranking System
+
+Grades are based on a total score out of 600 (six subjects worth 100 points each):
+
+- 540–600 = A
+- 480–539 = B
+- 420–479 = C
+- 360–419 = D
+- Below 360 = F
+
+## Program Workflow
+
+1. User enters school information like there teacchers information, school name, grade and year of study
+2. For each of the 12 students:
+   - Enter student name
+   - Enter grades for English, Math, History, Geography, Science, and Programming
+   - Program computes the student’s total and rank
+3. After all students are processed:
+   - Program sums and averages each subject's grades
+   - Counts how many students earned each letter grade
+4. Displays a complete formatted class report including student details, totals, averages, and rank distribution.
+
+## How to Run
+
+1. Ensure you have Java (JDK 8 or higher) installed. Preferably Intellij
+2. Compile the program:
+3. Insert the student reccord and see the output and the complete program
+
